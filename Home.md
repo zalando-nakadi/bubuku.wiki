@@ -1,1 +1,1 @@
-Welcome to the bubuku wiki!
+Welcome to the bubuku wiki!!
